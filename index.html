@@ -16,7 +16,7 @@ main{padding:27px clamp(18px,3vw,44px) 60px;min-width:0}.welcome{display:flex;ju
 .category-row{display:flex;gap:9px;flex-wrap:wrap}.category{padding:9px 14px;border-radius:20px;background:#2a2e35;color:#cbd0d7;font-weight:700}.category.active,.category:hover{background:#d8f8e8;color:#07502f}.empty{display:none;padding:40px;text-align:center;color:var(--muted);background:var(--panel);border-radius:10px}
 .page{display:none}.page.active{display:block}.profile-card{display:flex;gap:20px;align-items:center;background:var(--panel);padding:24px;border-radius:12px}.big-avatar{width:100px;height:100px;border-radius:14px;background:linear-gradient(135deg,#f6bd62,#df764a);display:grid;place-items:center;font-size:62px}.profile-card h2{margin:0 0 5px}.stat-row{display:flex;gap:30px;margin-top:15px;color:var(--muted)}.stat-row b{color:white;display:block;font-size:18px}.friends{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}.friend{background:var(--panel);padding:14px;border-radius:9px;display:flex;align-items:center;gap:12px}.friend .face{font-size:30px}.friend small{color:var(--muted);display:block}.settings-box{max-width:650px;background:var(--panel);padding:20px;border-radius:10px;margin:15px 0}.settings-box p{color:var(--muted)}.toggle{float:right;accent-color:var(--green);width:18px;height:18px}
 .modal-back{position:fixed;inset:0;background:#000b;z-index:30;display:none;place-items:center;padding:20px}.modal-back.show{display:grid}.modal{width:min(620px,100%);background:#252a31;border:1px solid #454c57;border-radius:13px;overflow:hidden;box-shadow:0 20px 80px #0009}.modal-art{height:220px;display:grid;place-items:center;font-size:100px;position:relative}.modal-body{padding:22px}.modal-body h2{margin:0 0 7px}.modal-body p{color:#bdc4ce}.modal-actions{display:flex;justify-content:space-between;align-items:center;margin-top:18px}.close{background:#3a4049;border-radius:7px;padding:10px 14px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#f1f4f2;color:#17211b;padding:11px 18px;border-radius:8px;font-weight:700;z-index:80;display:none;box-shadow:0 5px 25px #0008}
-#gameScreen{position:fixed;inset:0;background:#10151a;z-index:60;display:none;color:white}#gameScreen.show{display:block}#gameCanvas{width:100%;height:100%;display:block;touch-action:none}.game-top{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:linear-gradient(#0009,transparent);pointer-events:none}.game-top>*{pointer-events:auto}.game-title{font-weight:900;text-shadow:0 2px 5px #000}.game-top button,.game-bottom button{background:#20262dcc;border:1px solid #ffffff30;padding:9px 13px;border-radius:8px;font-weight:800}.game-hud{position:absolute;top:65px;left:18px;background:#111923c9;border:1px solid #ffffff2b;padding:12px 15px;border-radius:10px;max-width:min(360px,calc(100vw - 36px));backdrop-filter:blur(8px)}.game-hud strong{display:block;font-size:14px;margin-bottom:4px}.game-hud span{font-size:13px;color:#d3dce4}.game-bottom{position:absolute;bottom:15px;left:0;right:0;display:flex;justify-content:center;gap:8px;pointer-events:none}.game-bottom button{pointer-events:auto}.game-help{position:absolute;right:18px;top:65px;text-align:right;color:#fff;background:#111923a8;padding:10px 12px;border-radius:9px;font-size:12px;line-height:1.7}.game-overlay{position:absolute;inset:0;background:#071017c9;display:none;place-items:center;text-align:center;padding:20px}.game-overlay.show{display:grid}.game-overlay-card{max-width:420px;background:#202830;border:1px solid #ffffff30;border-radius:14px;padding:28px}.game-overlay h2{font-size:30px;margin:0 0 8px}.game-overlay p{color:#c3cbd4}.touch-controls{display:none;position:absolute;bottom:75px;left:18px;right:18px;justify-content:space-between;pointer-events:none}.touch-pad{display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(2,42px);gap:4px;pointer-events:auto}.touch-pad button,.touch-action{background:#151d26aa;border:1px solid #ffffff50;border-radius:8px;font-weight:900;touch-action:none}.touch-pad button:nth-child(1){grid-column:2}.touch-pad button:nth-child(2){grid-column:1;grid-row:2}.touch-pad button:nth-child(3){grid-column:2;grid-row:2}.touch-pad button:nth-child(4){grid-column:3;grid-row:2}.touch-action{width:62px;height:62px;align-self:end;pointer-events:auto}
+#gameScreen{position:fixed;inset:0;background:#10151a;z-index:60;display:none;color:white}#gameScreen.show{display:block}#gameCanvas{width:100%;height:100%;display:block;touch-action:none}#shiftReticle{position:absolute;left:50%;top:50%;width:7px;height:7px;border:1px solid #fff;border-radius:50%;transform:translate(-50%,-50%);opacity:0;pointer-events:none;box-shadow:0 0 4px #000}#gameScreen.shift-locked #shiftReticle{opacity:.9}.game-top{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:linear-gradient(#0009,transparent);pointer-events:none}.game-top>*{pointer-events:auto}.game-title{font-weight:900;text-shadow:0 2px 5px #000}.game-top button,.game-bottom button{background:#20262dcc;border:1px solid #ffffff30;padding:9px 13px;border-radius:8px;font-weight:800}.game-hud{position:absolute;top:65px;left:18px;background:#111923c9;border:1px solid #ffffff2b;padding:12px 15px;border-radius:10px;max-width:min(360px,calc(100vw - 36px));backdrop-filter:blur(8px)}.game-hud strong{display:block;font-size:14px;margin-bottom:4px}.game-hud span{font-size:13px;color:#d3dce4}.game-bottom{position:absolute;bottom:15px;left:0;right:0;display:flex;justify-content:center;gap:8px;pointer-events:none}.game-bottom button{pointer-events:auto}.game-help{position:absolute;right:18px;top:65px;text-align:right;color:#fff;background:#111923a8;padding:10px 12px;border-radius:9px;font-size:12px;line-height:1.7}.game-overlay{position:absolute;inset:0;background:#071017c9;display:none;place-items:center;text-align:center;padding:20px}.game-overlay.show{display:grid}.game-overlay-card{max-width:420px;background:#202830;border:1px solid #ffffff30;border-radius:14px;padding:28px}.game-overlay h2{font-size:30px;margin:0 0 8px}.game-overlay p{color:#c3cbd4}.touch-controls{display:none;position:absolute;bottom:75px;left:18px;right:18px;justify-content:space-between;pointer-events:none}.touch-pad{display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(2,42px);gap:4px;pointer-events:auto}.touch-pad button,.touch-action{background:#151d26aa;border:1px solid #ffffff50;border-radius:8px;font-weight:900;touch-action:none}.touch-pad button:nth-child(1){grid-column:2}.touch-pad button:nth-child(2){grid-column:1;grid-row:2}.touch-pad button:nth-child(3){grid-column:2;grid-row:2}.touch-pad button:nth-child(4){grid-column:3;grid-row:2}.touch-action{width:62px;height:62px;align-self:end;pointer-events:auto}
 footer{color:#747d88;font-size:12px;border-top:1px solid var(--line);padding-top:20px;margin-top:40px}
 @media(max-width:1100px){.game-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.layout{grid-template-columns:190px minmax(0,1fr)}}
 @media(max-width:800px){.layout{display:block}.sidebar{position:sticky;top:64px;z-index:8;height:auto;min-height:0;padding:7px 10px;border-right:0;border-bottom:1px solid var(--line);display:flex;overflow-x:auto;background:#1d2025}.nav-label,.side-note{display:none}.nav-btn{width:auto;white-space:nowrap;margin:0;padding:9px 12px}.nav-btn.active{box-shadow:inset 0 -3px var(--green)}main{padding:22px 16px}.game-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.top{gap:12px;padding:0 13px}.top-actions button:not(.signup){display:none}.hero{min-height:210px;padding:23px}.hero h2{font-size:28px}}
@@ -39,7 +39,7 @@ footer{color:#747d88;font-size:12px;border-top:1px solid var(--line);padding-top
 <section id="settings" class="page"><div class="welcome"><div><h1>Settings</h1><p>Customize your Blockworld experience.</p></div></div><div class="settings-box"><h3>Preferences</h3><p>Reduce motion <input class="toggle" type="checkbox"></p><hr style="border-color:#3b414a"><p>Show online friends <input class="toggle" type="checkbox" checked></p><hr style="border-color:#3b414a"><p>Enable experience sounds <input class="toggle" type="checkbox" checked></p></div><div class="settings-box"><h3>About this demo</h3><p>3D games run in your browser using WebGL. Each experience is single-player. Online accounts, chat, purchases, and multiplayer are not connected.</p></div></section>
 </main></div>
 <div class="modal-back" id="gameModal" onclick="if(event.target===this)closeGame()"><div class="modal"><div class="modal-art g1" id="modalArt">🧱</div><div class="modal-body"><div class="eyebrow">SINGLE-PLAYER 3D EXPERIENCE</div><h2 id="modalTitle">Experience</h2><p id="modalDesc">Explore this 3D experience.</p><div class="modal-actions"><button class="close" onclick="closeGame()">Close</button><div><button class="close" id="favoriteButton" onclick="toggleFavorite()">♡ Favorite</button> <button class="primary" onclick="launchGame()">▶ Play</button></div></div></div></div></div>
-<div id="gameScreen"><canvas id="gameCanvas"></canvas><div class="game-top"><button onclick="exitGame()">← Leave game</button><div class="game-title" id="playingTitle">Blockworld Adventure</div><button onclick="togglePause()">Ⅱ Pause</button></div><div class="game-hud"><strong id="objectiveTitle">OBJECTIVE</strong><span id="objectiveText">Collect the coins and reach the glowing goal.</span><div style="margin-top:7px;font-weight:900;color:#8fffc2" id="gameStats">Coins: 0 / 8</div></div><div class="game-help" id="gameHelp">WASD / arrows — Move<br>Space — Jump<br>Right mouse drag — Rotate camera<br>Mouse wheel — Zoom</div><div class="game-bottom"><button onclick="togglePause()">Ⅱ Pause</button><button onclick="restartGame()">↻ Restart</button></div><div class="touch-controls"><div class="touch-pad"><button data-key="w">▲</button><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div><button class="touch-action" data-key=" ">JUMP</button></div><div class="game-overlay" id="gameOverlay"><div class="game-overlay-card"><div style="font-size:45px" id="overlayEmoji">🎉</div><h2 id="overlayTitle">You made it!</h2><p id="overlayText">Great job.</p><button class="primary" onclick="restartGame()">Play again</button> <button class="close" onclick="exitGame()">Leave</button></div></div></div>
+<div id="gameScreen"><canvas id="gameCanvas"></canvas><div id="shiftReticle"></div><div class="game-top"><button onclick="exitGame()">← Leave game</button><div class="game-title" id="playingTitle">Blockworld Adventure</div><button onclick="togglePause()">Ⅱ Pause</button></div><div class="game-hud"><strong id="objectiveTitle">OBJECTIVE</strong><span id="objectiveText">Collect the coins and reach the glowing goal.</span><div style="margin-top:7px;font-weight:900;color:#8fffc2" id="gameStats">Coins: 0 / 8</div></div><div class="game-help" id="gameHelp">WASD / arrows — Move<br>Space — Jump<br>Right mouse drag — Rotate camera<br>Shift — Shift Lock<br>Mouse wheel — Zoom</div><div class="game-bottom"><button onclick="togglePause()">Ⅱ Pause</button><button onclick="restartGame()">↻ Restart</button></div><div class="touch-controls"><div class="touch-pad"><button data-key="w">▲</button><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div><button class="touch-action" data-key=" ">JUMP</button></div><div class="game-overlay" id="gameOverlay"><div class="game-overlay-card"><div style="font-size:45px" id="overlayEmoji">🎉</div><h2 id="overlayTitle">You made it!</h2><p id="overlayText">Great job.</p><button class="primary" onclick="restartGame()">Play again</button> <button class="close" onclick="exitGame()">Leave</button></div></div></div>
 <div class="toast" id="toast"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -66,26 +66,35 @@ function toggleFavorite(){if(!currentGame)return;if(favorites.has(currentGame.na
 function toast(msg){let el=document.getElementById('toast');el.textContent=msg;el.style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.style.display='none',2600)}
 document.getElementById('search').addEventListener('input',render);document.querySelectorAll('.category[data-filter]').forEach(b=>b.addEventListener('click',()=>{activeFilter=b.dataset.filter;document.querySelectorAll('.category[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}));document.querySelectorAll('#faces .category').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#faces .category').forEach(x=>x.classList.toggle('active',x===b));avatarFace=b.textContent;document.getElementById('avatarPreview').textContent=avatarFace;document.getElementById('profileAvatar').textContent=avatarFace}));
 /* ---------- Browser-based 3D single-player game engine ---------- */
-let renderer,scene,camera,clock,player,worldGroup,gameRunning=false,paused=false,raf=0,keys={},velocityY=0,grounded=false,cameraYaw=0,cameraPitch=.18,cameraDistance=12,mouseDown=false,lastMouseX=0,lastMouseY=0,coins=[],targets=[],collected=0,goal,gameMode='obby',worldBounds=28,gameTime=0,interactCooldown=0;let playerVelocity=new THREE.Vector3(),physicsSolids=[],rampSurfaces=[],dynamicBodies=[],jumpPad=null,physicsSpawn=new THREE.Vector3(0,0,8),lastSafePosition=new THREE.Vector3(0,0,8),playerRadius=.9,playerHeight=5;
+let renderer,scene,camera,clock,player,worldGroup,gameRunning=false,paused=false,raf=0,keys={},velocityY=0,grounded=false,cameraYaw=0,cameraPitch=.18,cameraDistance=6,mouseDown=false,lastMouseX=0,lastMouseY=0,coins=[],targets=[],collected=0,goal,gameMode='obby',worldBounds=28,gameTime=0,interactCooldown=0;let playerVelocity=new THREE.Vector3(),physicsSolids=[],rampSurfaces=[],dynamicBodies=[],jumpPad=null,physicsSpawn=new THREE.Vector3(0,0,8),lastSafePosition=new THREE.Vector3(0,0,8),playerRadius=.45,playerHeight=2.5,shiftLock=false,pointerLocked=false;
 const mat=(color,rough=.85,emissive=0)=>new THREE.MeshStandardMaterial({color,roughness:rough,emissive,emissiveIntensity:emissive?0.45:0});
 function box(parent,x,y,z,sx,sy,sz,material){let m=new THREE.Mesh(new THREE.BoxGeometry(sx,sy,sz),material);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;parent.add(m);if(parent===worldGroup&&physicsSolids)physicsSolids.push(m);return m}
 function sphere(parent,x,y,z,r,material){let m=new THREE.Mesh(new THREE.SphereGeometry(r,18,14),material);m.position.set(x,y,z);m.castShadow=true;parent.add(m);return m}
+function roundedHeadGeometry(){
+ // A classic Roblox-style block head: mostly flat faces with softly rounded edges.
+ const size=.6, bevel=.055, geo=new THREE.BoxGeometry(size,size,size,4,4,4),p=geo.attributes.position;
+ for(let i=0;i<p.count;i++){
+  const v=new THREE.Vector3(p.getX(i),p.getY(i),p.getZ(i));
+  const inner=size/2-bevel;
+  const q=new THREE.Vector3(THREE.MathUtils.clamp(v.x,-inner,inner),THREE.MathUtils.clamp(v.y,-inner,inner),THREE.MathUtils.clamp(v.z,-inner,inner));
+  const n=v.clone().sub(q).normalize().multiplyScalar(bevel).add(q);
+  p.setXYZ(i,n.x,n.y,n.z);
+ }
+ geo.computeVertexNormals();return geo;
+}
 function makeAvatar(){
- // Classic six-part R6 proportions: Head, Torso, two Arms, and two Legs.
- // The model origin is at the soles of the feet, matching the controller collider.
- let g=new THREE.Group(),skin=mat(0xf1c49b),shirt=mat(0x1689d4),pants=mat(0x26344e),dark=mat(0x20252c),white=mat(0xffffff);
+ // R6 silhouette at 50% world scale so it fits this demo's existing map geometry.
+ let g=new THREE.Group(),skin=mat(0xf1c49b),shirt=mat(0x1689d4),pants=mat(0x26344e),dark=mat(0x20252c);
  const part=(parent,x,y,z,sx,sy,sz,material)=>box(parent,x,y,z,sx,sy,sz,material);
- part(g,0,3,0,2,2,1,shirt);                 // Torso
- part(g,0,4.5,0,1,1,1,skin);                // Head
- // Simple classic face on the front (-Z).
- part(g,-.23,4.58,-.506,.12,.12,.018,dark);
- part(g,.23,4.58,-.506,.12,.12,.018,dark);
- part(g,0,4.31,-.51,.24,.045,.018,dark);
- // Pivot groups let the four R6 limbs swing independently while walking.
- const limb=(x,y,material,name)=>{let pivot=new THREE.Group();pivot.position.set(x,y,0);g.add(pivot);let mesh=part(pivot,0,-1,0,1,2,1,material);pivot.userData.limbName=name;return pivot};
- let leftArm=limb(-1.5,4,skin,'leftArm'),rightArm=limb(1.5,4,skin,'rightArm');
- let leftLeg=limb(-.5,2,pants,'leftLeg'),rightLeg=limb(.5,2,pants,'rightLeg');
- g.userData.limbs={leftArm,rightArm,leftLeg,rightLeg};g.userData.bodyHeight=5;
+ part(g,0,1.5,0,1,1,.5,shirt); // Torso
+ const head=new THREE.Mesh(roundedHeadGeometry(),skin);head.position.set(0,2.25,0);head.castShadow=true;head.receiveShadow=true;g.add(head);
+ // Face points toward local -Z, the same forward axis used by Roblox characters.
+ part(g,-.13,2.29,-.304,.055,.065,.012,dark);part(g,.13,2.29,-.304,.055,.065,.012,dark);
+ part(g,0,2.14,-.306,.16,.025,.012,dark);
+ const limb=(x,y,material,name)=>{let pivot=new THREE.Group();pivot.position.set(x,y,0);g.add(pivot);part(pivot,0,-.5,0,.5,1,.5,material);pivot.userData.limbName=name;return pivot};
+ let leftArm=limb(-.75,2,skin,'leftArm'),rightArm=limb(.75,2,skin,'rightArm');
+ let leftLeg=limb(-.25,1,pants,'leftLeg'),rightLeg=limb(.25,1,pants,'rightLeg');
+ g.userData.limbs={leftArm,rightArm,leftLeg,rightLeg};g.userData.bodyHeight=2.5;
  return g;
 }
 function addTree(x,z){let trunk=mat(0x79502e),leaves=mat(0x26864d);box(worldGroup,x,.8,z,.5,1.6,.5,trunk);let crown=sphere(worldGroup,x,2,z,1.1,leaves);crown.scale.set(1,1.15,1)}
@@ -110,14 +119,15 @@ function addBouncePad(x,z){
 }
 
 function resetWorld(){
+ if(document.pointerLockElement)document.exitPointerLock?.();shiftLock=false;pointerLocked=false;keys={};
  const canvas=document.getElementById('gameCanvas');if(!renderer){renderer=new THREE.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;}renderer.setSize(innerWidth,innerHeight);renderer.setClearColor(currentGame.mode==='horror'?0x101522:0x87c9ee);physicsSolids=[];rampSurfaces=[];dynamicBodies=[];jumpPad=null;playerVelocity.set(0,0,0);
  scene=new THREE.Scene();scene.background=new THREE.Color(currentGame.mode==='horror'?0x111827:0x87c9ee);scene.fog=new THREE.Fog(currentGame.mode==='horror'?0x111827:0x87c9ee,currentGame.mode==='horror'?12:35, currentGame.mode==='horror'?42:100);
  camera=new THREE.PerspectiveCamera(70,innerWidth/innerHeight,.1,180);camera.position.set(0,6,10);clock=new THREE.Clock();worldGroup=new THREE.Group();scene.add(worldGroup);scene.add(new THREE.HemisphereLight(0xffffff,0x526b5a, currentGame.mode==='horror'?.45:1.35));let sun=new THREE.DirectionalLight(0xffffff,currentGame.mode==='horror'?.35:1.1);sun.position.set(-12,25,10);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);scene.add(sun);
  let floorColor=currentGame.mode==='horror'?0x252b36:0x5aa85c;box(worldGroup,0,-.35,0,80,.7,80,mat(floorColor));
  // distant blocky hills and trees
  if(currentGame.mode!=='horror'){for(let i=0;i<28;i++){let x=(Math.random()-.5)*70,z=(Math.random()-.5)*70;if(Math.abs(x)<10&&Math.abs(z)<10)continue;let h=1+Math.random()*4;box(worldGroup,x,h/2-0.3,z,2+Math.random()*4,h,2+Math.random()*4,mat([0x70b6d9,0x7bba6a,0x8b9ba9][i%3]));if(i%3===0)addTree(x+3,z+2)}}
- player=makeAvatar();player.position.set(0,0,8);worldGroup.add(player);velocityY=0;grounded=true;coins=[];targets=[];collected=0;gameTime=0;cameraYaw=0;cameraPitch=.18;cameraDistance=12;goal=null;
- const mode=currentGame.mode;physicsSpawn.set(0,0,mode==='race'?19:8);lastSafePosition.copy(physicsSpawn);cameraDistance=12;
+ player=makeAvatar();player.position.set(0,0,8);worldGroup.add(player);velocityY=0;grounded=true;coins=[];targets=[];collected=0;gameTime=0;cameraYaw=0;cameraPitch=.18;cameraDistance=6;goal=null;
+ const mode=currentGame.mode;physicsSpawn.set(0,0,mode==='race'?19:8);lastSafePosition.copy(physicsSpawn);cameraDistance=6;
  if(mode==='obby'){
   box(worldGroup,0,-.1,8,9,.3,8,mat(0x397a52));
   platform(0,.1,3,4,4,0x4dbb81);platform(-3,.7,-1,3,3,0xe5a34c);platform(1,1.4,-5,3,3,0x9d7ce0);platform(4,2.1,-9,3,3,0xe76c7a);platform(0,2.8,-13,3,3,0x55a9e8);platform(-4,3.5,-17,3,3,0xe5a34c);platform(0,4.2,-21,5,5,0x54c887);
@@ -170,33 +180,39 @@ function resetWorld(){
 }
 function resize3d(){if(!renderer||!camera)return;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)}
 function updateHUD(){let count=gameMode==='mine'?targets.length:coins.length;document.getElementById('gameStats').textContent=gameMode==='physics'?'Speed: 0 · Grounded':(gameMode==='mine'?'Crystals mined: ':gameMode==='horror'?'Keys found: ':'Collected: ')+collected+' / '+count}
-function startGame(){if(!window.THREE){toast('3D engine could not load. Check your internet connection and reload.');return}closeGame();document.getElementById('gameScreen').classList.add('show');document.getElementById('playingTitle').textContent=currentGame.name;gameMode=currentGame.mode;document.getElementById('objectiveTitle').textContent=gameMode==='obby'?'OBBY CHALLENGE':gameMode==='race'?'RACE TRACK':gameMode==='mine'?'MINING QUEST':gameMode==='horror'?'ESCAPE THE HOTEL':gameMode==='physics'?'PHYSICS PLAYGROUND':'EXPLORE';document.getElementById('objectiveText').textContent=gameMode==='physics'?'Test the R6 controller, climb ramps, bounce, and push loose blocks.':currentGame.desc;document.getElementById('gameHelp').innerHTML=gameMode==='mine'?'WASD — Move<br>Click crystals — Mine<br>Mouse drag — Rotate camera':'WASD / arrows — Move<br>Space — Jump<br>Right mouse drag — Rotate camera<br>Mouse wheel — Zoom';paused=false;document.getElementById('gameOverlay').classList.remove('show');resetWorld();gameRunning=true;clock.start();cancelAnimationFrame(raf);animate()}
+function startGame(){if(!window.THREE){toast('3D engine could not load. Check your internet connection and reload.');return}closeGame();document.getElementById('gameScreen').classList.add('show');document.getElementById('playingTitle').textContent=currentGame.name;gameMode=currentGame.mode;document.getElementById('objectiveTitle').textContent=gameMode==='obby'?'OBBY CHALLENGE':gameMode==='race'?'RACE TRACK':gameMode==='mine'?'MINING QUEST':gameMode==='horror'?'ESCAPE THE HOTEL':gameMode==='physics'?'PHYSICS PLAYGROUND':'EXPLORE';document.getElementById('objectiveText').textContent=gameMode==='physics'?'Test the R6 controller, climb ramps, bounce, and push loose blocks.':currentGame.desc;document.getElementById('gameHelp').innerHTML=gameMode==='mine'?'WASD — Move<br>Click crystals — Mine<br>Mouse drag — Rotate camera':'WASD / arrows — Move<br>Space — Jump<br>Right mouse drag — Rotate camera<br>Shift — Shift Lock<br>Mouse wheel — Zoom';paused=false;document.getElementById('gameOverlay').classList.remove('show');resetWorld();gameRunning=true;clock.start();cancelAnimationFrame(raf);animate()}
 function launchGame(){startGame()}
-function exitGame(){gameRunning=false;paused=false;cancelAnimationFrame(raf);document.getElementById('gameScreen').classList.remove('show');document.exitPointerLock?.()}
+function exitGame(){gameRunning=false;paused=false;shiftLock=false;cancelAnimationFrame(raf);document.getElementById('gameScreen').classList.remove('show');if(document.pointerLockElement)document.exitPointerLock?.()}
 function restartGame(){document.getElementById('gameOverlay').classList.remove('show');resetWorld();paused=false;gameRunning=true;clock.start();animate()}
 function togglePause(){if(!gameRunning)return;paused=!paused;if(paused){document.getElementById('overlayEmoji').textContent='⏸️';document.getElementById('overlayTitle').textContent='Game paused';document.getElementById('overlayText').textContent='Take a breather. Resume when you are ready.';document.getElementById('gameOverlay').classList.add('show');document.querySelector('#gameOverlay .primary').textContent='Resume';document.querySelector('#gameOverlay .primary').onclick=()=>{paused=false;document.getElementById('gameOverlay').classList.remove('show');document.querySelector('#gameOverlay .primary').textContent='Play again';document.querySelector('#gameOverlay .primary').onclick=restartGame;clock.getDelta()}}}
 function winGame(){paused=true;document.getElementById('overlayEmoji').textContent='🏆';document.getElementById('overlayTitle').textContent='You did it!';document.getElementById('overlayText').textContent='You completed '+currentGame.name+' in '+Math.floor(gameTime)+' seconds. Nice work!';document.getElementById('gameOverlay').classList.add('show');document.querySelector('#gameOverlay .primary').textContent='Play again';document.querySelector('#gameOverlay .primary').onclick=restartGame}
-function animate(){
- if(!gameRunning)return;raf=requestAnimationFrame(animate);
- if(paused){renderer.render(scene,camera);return}
- let dt=Math.min(clock.getDelta(),.033);gameTime+=dt;
- // Camera-relative input with Roblox-like acceleration, friction and air control.
+function updateCharacterMotor(dt){
+ // Character controller: movement intent is transformed by camera yaw only; camera pitch never tilts movement.
  let forward=0,side=0;
  if(keys.w||keys.ArrowUp)forward+=1;if(keys.s||keys.ArrowDown)forward-=1;
  if(keys.a||keys.ArrowLeft)side-=1;if(keys.d||keys.ArrowRight)side+=1;
  let inputLen=Math.hypot(forward,side);if(inputLen>1){forward/=inputLen;side/=inputLen}
- let wishX=(Math.sin(cameraYaw)*forward+Math.cos(cameraYaw)*side);
- let wishZ=(-Math.cos(cameraYaw)*forward+Math.sin(cameraYaw)*side);
- let maxSpeed=16;if(gameMode==='race')maxSpeed*=1.35;
- // Roblox legacy Humanoid defaults: 16 studs/s, strong ground response, limited air steering.
- let accel=grounded?78:18,friction=grounded?72:1.5;
- if(inputLen>0){playerVelocity.x+=wishX*accel*dt;playerVelocity.z+=wishZ*accel*dt}
- else {let h=Math.hypot(playerVelocity.x,playerVelocity.z),drop=Math.min(h,friction*dt),scale=h>0?(h-drop)/h:0;playerVelocity.x*=scale;playerVelocity.z*=scale}
- let horizontalSpeed=Math.hypot(playerVelocity.x,playerVelocity.z);if(horizontalSpeed>maxSpeed){playerVelocity.x*=maxSpeed/horizontalSpeed;playerVelocity.z*=maxSpeed/horizontalSpeed}
- // Jump buffering and coyote-time make platforming responsive without floaty mid-air control.
- if(keys[' ']&&grounded&&gameMode!=='mine'&&gameMode!=='horror'&&gameMode!=='town'){velocityY=50;grounded=false;keys[' ']=false}
- // Roblox Workspace.Gravity default: 196.2 studs/s^2.
- velocityY-=196.2*dt;velocityY=Math.max(velocityY,-196.2);
+ const sin=Math.sin(cameraYaw),cos=Math.cos(cameraYaw);
+ const wishX=-sin*forward+cos*side, wishZ=-cos*forward-sin*side;
+ const maxSpeed=(gameMode==='race'?10.8:8.0); // 16 Roblox studs/s mapped to the demo's 0.5 scale.
+ const accel=grounded?60:6.5, braking=grounded?88:2.0;
+ if(inputLen>0){
+  const targetX=wishX*maxSpeed,targetZ=wishZ*maxSpeed;
+  let dx=targetX-playerVelocity.x,dz=targetZ-playerVelocity.z,change=Math.hypot(dx,dz),step=accel*dt;
+  if(change>step){dx*=step/change;dz*=step/change}
+  playerVelocity.x+=dx;playerVelocity.z+=dz;
+ }else{
+  const speed=Math.hypot(playerVelocity.x,playerVelocity.z),drop=Math.min(speed,braking*dt),scale=speed>0?(speed-drop)/speed:0;
+  playerVelocity.x*=scale;playerVelocity.z*=scale;
+ }
+ const horizontalSpeed=Math.hypot(playerVelocity.x,playerVelocity.z);
+ if(horizontalSpeed>maxSpeed){playerVelocity.x*=maxSpeed/horizontalSpeed;playerVelocity.z*=maxSpeed/horizontalSpeed}
+ // Roblox defaults scaled consistently with the half-size character: JumpPower 25, gravity 98.1.
+ if(keys[' ']&&grounded&&gameMode!=='mine'&&gameMode!=='horror'&&gameMode!=='town'){velocityY=25;grounded=false;keys[' ']=false}
+ velocityY-=98.1*dt;velocityY=Math.max(velocityY,-98.1);
+ return inputLen;
+}
+function resolveCharacterCollisions(dt){
  let oldY=player.position.y,oldX=player.position.x,oldZ=player.position.z;
  let nextX=oldX+playerVelocity.x*dt,nextZ=oldZ+playerVelocity.z*dt;
  // AABB character collision against every static block, resolved per axis.
@@ -204,7 +220,7 @@ function animate(){
  function dims(o){let b=new THREE.Box3().setFromObject(o);return b}
  function blockedAt(x,z){for(let o of physicsSolids){if(o===player||o.userData.dynamic||o.userData.isRamp)continue;let b=dims(o);if(x>b.max.x+playerRadius||x<b.min.x-playerRadius||z>b.max.z+playerRadius||z<b.min.z-playerRadius)continue;if(player.position.y+playerHeight>b.min.y+.02&&player.position.y<b.max.y-.03)return true}return false}
  // Humanoids can step up small ledges. Reproduce the classic ~2-stud step allowance.
- function tryStep(x,z){if(!grounded)return false;let current=player.position.y,best=current;for(let o of physicsSolids){if(o.userData.dynamic||o.userData.isRamp)continue;let b=dims(o);if(x<b.min.x-playerRadius||x>b.max.x+playerRadius||z<b.min.z-playerRadius||z>b.max.z+playerRadius)continue;let top=b.max.y;if(top>current+.03&&top<=current+2.0)best=Math.max(best,top)}if(best<=current)return false;for(let o of physicsSolids){if(o.userData.dynamic||o.userData.isRamp)continue;let b=dims(o);if(x>b.max.x+playerRadius||x<b.min.x-playerRadius||z>b.max.z+playerRadius||z<b.min.z-playerRadius)continue;if(best+playerHeight>b.min.y+.02&&best<b.max.y-.03&&b.max.y>best+.03)return false}player.position.y=best;velocityY=0;grounded=true;return true}
+ function tryStep(x,z){if(!grounded)return false;let current=player.position.y,best=current;for(let o of physicsSolids){if(o.userData.dynamic||o.userData.isRamp)continue;let b=dims(o);if(x<b.min.x-playerRadius||x>b.max.x+playerRadius||z<b.min.z-playerRadius||z>b.max.z+playerRadius)continue;let top=b.max.y;if(top>current+.03&&top<=current+1.0)best=Math.max(best,top)}if(best<=current)return false;for(let o of physicsSolids){if(o.userData.dynamic||o.userData.isRamp)continue;let b=dims(o);if(x>b.max.x+playerRadius||x<b.min.x-playerRadius||z>b.max.z+playerRadius||z<b.min.z-playerRadius)continue;if(best+playerHeight>b.min.y+.02&&best<b.max.y-.03&&b.max.y>best+.03)return false}player.position.y=best;velocityY=0;grounded=true;return true}
  if(!blockedAt(nextX,oldZ)||tryStep(nextX,oldZ))player.position.x=nextX;else playerVelocity.x=0;
  if(!blockedAt(player.position.x,nextZ)||tryStep(player.position.x,nextZ))player.position.z=nextZ;else playerVelocity.z=0;
  let nextY=oldY+velocityY*dt,landY=0;
@@ -217,8 +233,35 @@ function animate(){
  // Stop upward movement when the avatar's head hits a ceiling or platform underside.
  if(velocityY>0){for(let o of physicsSolids){if(o.userData.dynamic||o.userData.isRamp)continue;let b=dims(o);if(player.position.x+playerRadius>b.min.x&&player.position.x-playerRadius<b.max.x&&player.position.z+playerRadius>b.min.z&&player.position.z-playerRadius<b.max.z){if(oldY+playerHeight<=b.min.y+.08&&nextY+playerHeight>=b.min.y){nextY=b.min.y-playerHeight;velocityY=0;break}}}}
  if(nextY<=landY){player.position.y=landY;velocityY=0;grounded=true}else{player.position.y=nextY;grounded=false}
+ }
+function updateCharacterFacing(dt){
+ const moveSpeed=Math.hypot(playerVelocity.x,playerVelocity.z);
+ // AutoRotate faces travel direction; Shift Lock instead aligns the rig to camera yaw.
+ let desiredYaw=shiftLock?cameraYaw:(moveSpeed>.18?Math.atan2(-playerVelocity.x,-playerVelocity.z):player.rotation.y);
+ let yawDelta=Math.atan2(Math.sin(desiredYaw-player.rotation.y),Math.cos(desiredYaw-player.rotation.y));
+ player.rotation.y+=yawDelta*(1-Math.exp(-(shiftLock?18:12)*dt));
+ // R6 walk cycle: the arms counter-swing the legs, with no artificial root bob.
+ let limbs=player.userData.limbs,swing=Math.sin(gameTime*10)*.72*(grounded?Math.min(1,moveSpeed/4):0);
+ if(limbs){limbs.leftLeg.rotation.x=swing;limbs.rightLeg.rotation.x=-swing;limbs.leftArm.rotation.x=-swing*.8;limbs.rightArm.rotation.x=swing*.8;}
+ }
+function updateFollowCamera(dt){
+ // Third-person camera follows the avatar. Shift Lock adds Roblox's over-right-shoulder offset.
+ const shoulder=shiftLock?.42:0;
+ let target=new THREE.Vector3(player.position.x+Math.cos(cameraYaw)*shoulder,player.position.y+1.5,player.position.z-Math.sin(cameraYaw)*shoulder);
+ let desired=new THREE.Vector3(target.x+Math.sin(cameraYaw)*cameraDistance*Math.cos(cameraPitch),target.y+Math.sin(cameraPitch)*cameraDistance,target.z+Math.cos(cameraYaw)*cameraDistance*Math.cos(cameraPitch));
+ let rayDir=desired.clone().sub(target),rayLen=rayDir.length();rayDir.normalize();let ray=new THREE.Raycaster(target,rayDir,0,rayLen);let hits=ray.intersectObjects(worldGroup.children,true).filter(h=>!player.getObjectById(h.object.id)&&!h.object.userData.dynamic);
+ let safeDist=rayLen;if(hits.length)safeDist=Math.max(1.15,hits[0].distance-.28);desired=target.clone().addScaledVector(rayDir,safeDist);
+ camera.position.lerp(desired,1-Math.exp(-14*dt));camera.lookAt(target);
+ }
+
+function animate(){
+ if(!gameRunning)return;raf=requestAnimationFrame(animate);document.getElementById('gameScreen').classList.toggle('shift-locked',shiftLock);
+ if(paused){renderer.render(scene,camera);return}
+ let dt=Math.min(clock.getDelta(),.033);gameTime+=dt;
+ let inputLen=updateCharacterMotor(dt);
+ resolveCharacterCollisions(dt);
  // Bounce pad applies a strong vertical impulse.
- if(jumpPad&&Math.abs(player.position.x-jumpPad.position.x)<1.7&&Math.abs(player.position.z-jumpPad.position.z)<1.7&&grounded&&gameTime-interactCooldown>.3){velocityY=17;grounded=false;interactCooldown=gameTime}
+ if(jumpPad&&Math.abs(player.position.x-jumpPad.position.x)<1.7&&Math.abs(player.position.z-jumpPad.position.z)<1.7&&grounded&&gameTime-interactCooldown>.3){velocityY=8.5;grounded=false;interactCooldown=gameTime}
  // Simple rigid-body props: gravity, floor collision, damping and player push impulse.
  for(let body of dynamicBodies){let m=body.mesh;if(!m.visible)continue;body.velocity.y-=24*dt;m.position.addScaledVector(body.velocity,dt);
   let floor=body.size/2;if(m.position.y<floor){m.position.y=floor;if(body.velocity.y<-.7)body.velocity.y*=-.28;else body.velocity.y=0;body.velocity.x*=.82;body.velocity.z*=.82}
@@ -230,27 +273,42 @@ function animate(){
  player.position.x=THREE.MathUtils.clamp(player.position.x,-worldBounds,worldBounds);player.position.z=THREE.MathUtils.clamp(player.position.z,-worldBounds-14,worldBounds);
  if(player.position.y< -12){player.position.copy(lastSafePosition);velocityY=0;playerVelocity.set(0,0,0);toast('Respawned at your last safe spot.')}
  if(grounded&&player.position.y<.5)lastSafePosition.copy(player.position);
- if(Math.hypot(playerVelocity.x,playerVelocity.z)>.35)player.rotation.y=Math.atan2(playerVelocity.x,playerVelocity.z);
- // Alternating R6 limb swing while grounded.
- let limbs=player.userData.limbs,moveSpeed=Math.hypot(playerVelocity.x,playerVelocity.z);
- let stride=grounded?Math.min(1,moveSpeed/8):0,swing=Math.sin(gameTime*10)*.72*stride;
- if(limbs){limbs.leftLeg.rotation.x=swing;limbs.rightLeg.rotation.x=-swing;limbs.leftArm.rotation.x=-swing*.8;limbs.rightArm.rotation.x=swing*.8;}
- // Roblox-like orbit camera: smooth follow, adjustable zoom and collision obstruction.
- let target=new THREE.Vector3(player.position.x,player.position.y+3.0,player.position.z);
- let desired=new THREE.Vector3(target.x+Math.sin(cameraYaw)*cameraDistance*Math.cos(cameraPitch),target.y+Math.sin(cameraPitch)*cameraDistance+1.2,target.z+Math.cos(cameraYaw)*cameraDistance*Math.cos(cameraPitch));
- let rayDir=desired.clone().sub(target),rayLen=rayDir.length();rayDir.normalize();let ray=new THREE.Raycaster(target,rayDir,0,rayLen);let hits=ray.intersectObjects(worldGroup.children,true).filter(h=>!player.getObjectById(h.object.id)&&!h.object.userData.dynamic);
- let safeDist=rayLen;if(hits.length)safeDist=Math.max(1.15,hits[0].distance-.28);desired=target.clone().addScaledVector(rayDir,safeDist);
- camera.position.lerp(desired,1-Math.pow(.0008,dt));camera.lookAt(target);
+ updateCharacterFacing(dt);
+ updateFollowCamera(dt);
  // Collectibles and portal.
  coins.forEach((c,i)=>{if(!c.userData.taken){c.rotation.y+=dt*2.5;c.position.y=c.userData.baseY+Math.sin(gameTime*2+i)*.15;if(c.position.distanceTo(new THREE.Vector3(player.position.x,player.position.y+1,player.position.z))<1.25){c.userData.taken=true;c.visible=false;collected++;updateHUD();if(collected>=coins.length)document.getElementById('objectiveText').textContent='All collectibles found! Head to the glowing goal.'}}});
  if(goal){goal.rotation.y+=dt*.6;let dist=goal.position.distanceTo(player.position);if(dist<2.3&&collected>=coins.length&&gameMode!=='physics')winGame()}
- if(gameMode==='physics')document.getElementById('gameStats').textContent='Speed: '+Math.hypot(playerVelocity.x,playerVelocity.z).toFixed(1)+' / 16 · '+(grounded?'Grounded':'Airborne');
+ if(gameMode==='physics')document.getElementById('gameStats').textContent='Speed: '+(Math.hypot(playerVelocity.x,playerVelocity.z)*2).toFixed(1)+' / 16 · '+(grounded?'Grounded':'Airborne');
  renderer.render(scene,camera)
 }
 function mineAt(event){if(!gameRunning||gameMode!=='mine'||paused)return;let rect=renderer.domElement.getBoundingClientRect(),mouse=new THREE.Vector2((event.clientX/rect.width)*2-1,-(event.clientY/rect.height)*2+1),ray=new THREE.Raycaster();ray.setFromCamera(mouse,camera);let hits=ray.intersectObjects(targets.filter(t=>t.visible),false);if(hits.length&&hits[0].distance<8){let b=hits[0].object;b.visible=false;let idx=targets.indexOf(b);let crystal=worldGroup.children.find(o=>o.geometry?.type==='OctahedronGeometry'&&o.position.distanceTo(b.position)<.1);if(crystal)crystal.visible=false;collected++;updateHUD();toast('Crystal mined!');if(collected>=coins.length)document.getElementById('objectiveText').textContent='All crystals mined! Reach the green portal.'}}
-document.addEventListener('keydown',e=>{if([' ','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))e.preventDefault();keys[e.key.length===1?e.key.toLowerCase():e.key]=true;if(e.key==='Escape'&&document.getElementById('gameScreen').classList.contains('show'))togglePause()});document.addEventListener('keyup',e=>{keys[e.key.length===1?e.key.toLowerCase():e.key]=false});
+document.addEventListener('keydown',e=>{
+ if([' ','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))e.preventDefault();
+ if(e.key==='Shift'&&!e.repeat&&gameRunning&&!paused){
+  shiftLock=!shiftLock;
+  if(shiftLock){document.getElementById('gameCanvas').requestPointerLock?.();}
+  else if(document.pointerLockElement)document.exitPointerLock?.();
+  toast(shiftLock?'Shift Lock enabled':'Shift Lock disabled');
+ }
+ keys[e.key.length===1?e.key.toLowerCase():e.key]=true;
+ if(e.key==='Escape'&&document.getElementById('gameScreen').classList.contains('show')){if(shiftLock){shiftLock=false;if(document.pointerLockElement)document.exitPointerLock?.();}else togglePause()}
+});
+document.addEventListener('keyup',e=>{keys[e.key.length===1?e.key.toLowerCase():e.key]=false});
+document.addEventListener('pointerlockchange',()=>{pointerLocked=document.pointerLockElement===document.getElementById('gameCanvas');if(!pointerLocked&&shiftLock&&gameRunning){shiftLock=false}});
+document.addEventListener('pointerlockerror',()=>{pointerLocked=false;toast('Mouse lock was blocked. Use right-click drag to rotate the camera.');});
 document.getElementById('gameCanvas').addEventListener('contextmenu',e=>e.preventDefault());
-document.getElementById('gameCanvas').addEventListener('pointerdown',e=>{if(gameMode==='mine'){mineAt(e);return}if(e.button!==2)return;mouseDown=true;lastMouseX=e.clientX;lastMouseY=e.clientY});window.addEventListener('pointerup',()=>mouseDown=false);window.addEventListener('wheel',e=>{if(gameRunning&&!paused){e.preventDefault();cameraDistance=THREE.MathUtils.clamp(cameraDistance+Math.sign(e.deltaY)*1.0,4,18)}},{passive:false});window.addEventListener('pointermove',e=>{if(mouseDown&&gameRunning&&!paused){cameraYaw-=(e.clientX-lastMouseX)*.006;cameraPitch=THREE.MathUtils.clamp(cameraPitch+(e.clientY-lastMouseY)*.004,-.25,.8);lastMouseX=e.clientX;lastMouseY=e.clientY}});
+document.getElementById('gameCanvas').addEventListener('pointerdown',e=>{
+ if(gameMode==='mine'){mineAt(e);return}
+ if(shiftLock&&pointerLocked)return;
+ if(e.button!==2)return;mouseDown=true;lastMouseX=e.clientX;lastMouseY=e.clientY;
+});
+window.addEventListener('pointerup',()=>mouseDown=false);
+window.addEventListener('wheel',e=>{if(gameRunning&&!paused){e.preventDefault();cameraDistance=THREE.MathUtils.clamp(cameraDistance+Math.sign(e.deltaY)*.65,2.2,12)}},{passive:false});
+window.addEventListener('pointermove',e=>{
+ if(!gameRunning||paused)return;
+ if(pointerLocked&&shiftLock){cameraYaw+=e.movementX*.0028;cameraPitch=THREE.MathUtils.clamp(cameraPitch-e.movementY*.0022,-.22,.72);return}
+ if(mouseDown){cameraYaw+=(e.clientX-lastMouseX)*.006;cameraPitch=THREE.MathUtils.clamp(cameraPitch-(e.clientY-lastMouseY)*.004,-.22,.72);lastMouseX=e.clientX;lastMouseY=e.clientY}
+});
 document.querySelectorAll('[data-key]').forEach(b=>{let k=b.dataset.key;b.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,()=>keys[k]=false))});
 window.addEventListener('resize',resize3d);
 </script></body></html>
